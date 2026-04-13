@@ -63,7 +63,7 @@ function App() {
       {/* Entry Form Modal */}
       <AnimatePresence>
         {isFormOpen && (
-          <div className="fixed inset-0 z-200 flex items-center justify-center p-6">
+          <div className="fixed inset-0 z-200 flex items-center justify-center md:p-6">
             <motion.div 
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               className="absolute inset-0 bg-slate-900/40 backdrop-blur-sm"
@@ -73,7 +73,7 @@ function App() {
               initial={{ opacity: 0, scale: 0.9, y: 50 }} 
               animate={{ opacity: 1, scale: 1, y: 0 }} 
               exit={{ opacity: 0, scale: 0.9, y: 50 }}
-              className="relative w-full max-w-2xl bg-white rounded-[2.5rem] shadow-2xl overflow-y-auto max-h-[90vh]"
+              className="relative w-full h-full md:h-auto md:max-w-2xl bg-white md:rounded-[2.5rem] shadow-2xl overflow-y-auto md:max-h-[90vh]"
             >
               <div className="p-2 sticky top-0 right-0 flex justify-end z-10">
                  <button 

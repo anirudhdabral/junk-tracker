@@ -95,7 +95,7 @@ const EntryForm: React.FC<EntryFormProps> = ({ onAddEntry }) => {
 
   return (
     <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}>
-      <div className="flex md:items-center justify-between flex-col md:flex-row mb-8">
+      <div className="flex md:items-center justify-between flex-col md:flex-row mb-4">
         <div>
           <h2 className="text-xl font-black text-brand-primary tracking-tighter flex items-center gap-2">
             <span className="text-2xl">✨</span> New Log
@@ -239,7 +239,7 @@ const EntryForm: React.FC<EntryFormProps> = ({ onAddEntry }) => {
             </div>
             <div className="space-y-1.5">
               <label className="text-[10px] font-black uppercase opacity-40 tracking-widest ml-1">
-                Source
+                Place
               </label>
               <select
                 className="w-full p-3.5 rounded-xl bg-white border border-slate-200 focus:border-brand-primary outline-none font-bold capitalize text-sm"
