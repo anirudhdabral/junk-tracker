@@ -6,27 +6,9 @@ import EntryForm from './components/EntryForm';
 import Dashboard from './components/Dashboard';
 import EntryList from './components/EntryList';
 
-const SAMPLE_DATA: JunkEntry[] = [
-  {
-    id: '1', item: 'Pepperoni Pizza XL', type: 'solid', price: 850, timeOfDay: 'evening', trigger: 'craving', location: 'outside', healthScore: 2, moodBefore: 4, moodAfter: 5, couldBeAvoided: false, createdAt: Date.now() - 86400000 * 3,
-  },
-  {
-    id: '2', item: 'Caramel Macchiato', type: 'liquid', price: 380, timeOfDay: 'morning', trigger: 'stress', location: 'office', healthScore: 3, moodBefore: 2, moodAfter: 4, couldBeAvoided: true, createdAt: Date.now() - 86400000 * 2,
-  },
-  {
-    id: '3', item: 'Late Night Tacos', type: 'both', price: 450, timeOfDay: 'late night', trigger: 'bored', location: 'outside', healthScore: 1, moodBefore: 3, moodAfter: 2, couldBeAvoided: true, createdAt: Date.now() - 86400000,
-  }
-];
-
 function App() {
   const [entries, setEntries] = useLocalStorage<JunkEntry[]>('junk-tracker', []);
   const [isFormOpen, setIsFormOpen] = useState(false);
-
-  useEffect(() => {
-    if (entries.length === 0) {
-      setEntries(SAMPLE_DATA);
-    }
-  }, []);
 
   const addEntry = (entry: JunkEntry) => {
     setEntries([entry, ...entries]);

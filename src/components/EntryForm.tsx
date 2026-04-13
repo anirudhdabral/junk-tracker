@@ -61,7 +61,7 @@ const EntryForm: React.FC<EntryFormProps> = ({ onAddEntry }) => {
       initial={{ opacity: 0, y: 30 }} 
       animate={{ opacity: 1, y: 0 }} 
     >
-      <div className="flex items-center justify-between mb-8">
+      <div className="flex items-center justify-between flex-col sm:flex-row mb-8">
         <div>
           <h2 className="text-xl font-black text-brand-primary tracking-tighter flex items-center gap-2">
              <span className="text-2xl">✨</span> New Log
