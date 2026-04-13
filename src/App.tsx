@@ -1,10 +1,10 @@
-import { useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
+import { useState } from 'react';
+import Dashboard from './components/Dashboard';
+import EntryForm from './components/EntryForm';
+import EntryList from './components/EntryList';
 import { useLocalStorage } from './hooks/useLocalStorage';
 import type { JunkEntry } from './types';
-import EntryForm from './components/EntryForm';
-import Dashboard from './components/Dashboard';
-import EntryList from './components/EntryList';
 
 function App() {
   const [entries, setEntries] = useLocalStorage<JunkEntry[]>('junk-tracker', []);
