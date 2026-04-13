@@ -13,7 +13,7 @@ export default defineConfig({
       injectRegister: 'auto',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'JunkTracker - Premium Audit',
+        name: 'JunkTracker',
         short_name: 'JunkTracker',
         description: 'Advanced Mindful Consumption & Financial Audit System',
         theme_color: '#8b5cf6',
