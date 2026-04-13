@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d1060;stop-opacity:1" />
+    </linearGradient>
+    <!-- Top bun gradient -->
+    <linearGradient id="bunTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e2b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    <!-- Bottom bun gradient -->
+    <linearGradient id="bunBot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+    </linearGradient>
+    <!-- Patty gradient -->
+    <linearGradient id="patty" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3010;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a1f08;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGrad)" />
+
+  <!-- ===== TOP BUN ===== -->
+  <!-- Dome shape -->
+  <ellipse cx="256" cy="188" rx="168" ry="22" fill="#b45309" />
+  <path d="M88 188 Q88 110 256 110 Q424 110 424 188 Z" fill="url(#bunTop)" />
+  <!-- Bun shine -->
+  <ellipse cx="220" cy="138" rx="55" ry="18" fill="#fde68a" opacity="0.35" transform="rotate(-18 220 138)" />
+
+  <!-- Sesame seeds -->
+  <ellipse cx="205" cy="148" rx="14" ry="7" fill="#fef3c7" opacity="0.9" transform="rotate(-20 205 148)" />
+  <ellipse cx="270" cy="128" rx="14" ry="7" fill="#fef3c7" opacity="0.9" transform="rotate(10 270 128)" />
+  <ellipse cx="330" cy="148" rx="14" ry="7" fill="#fef3c7" opacity="0.9" transform="rotate(25 330 148)" />
+  <ellipse cx="240" cy="170" rx="12" ry="6" fill="#fef3c7" opacity="0.9" transform="rotate(-10 240 170)" />
+  <ellipse cx="300" cy="165" rx="12" ry="6" fill="#fef3c7" opacity="0.9" transform="rotate(15 300 165)" />
+
+  <!-- Bun bottom edge -->
+  <ellipse cx="256" cy="188" rx="168" ry="22" fill="#d97706" />
+  <ellipse cx="256" cy="184" rx="168" ry="18" fill="#fbbf24" />
+
+  <!-- ===== LETTUCE ===== -->
+  <ellipse cx="256" cy="222" rx="178" ry="20" fill="#15803d" />
+  <!-- Wavy lettuce edge left-->
+  <path d="M78 210 Q100 195 125 210 Q148 225 170 210 Q192 196 214 210 Q236 224 256 210 Q278 196 298 210 Q320 224 340 210 Q362 196 385 210 Q408 224 434 210 L434 230 Q408 244 385 230 Q362 216 340 230 Q320 244 298 230 Q278 216 256 230 Q236 244 214 230 Q192 216 170 230 Q148 244 125 230 Q102 216 78 230 Z" fill="#16a34a" />
+
+  <!-- ===== CHEESE ===== -->
+  <rect x="88" y="230" width="336" height="28" rx="4" fill="#fbbf24" />
+  <!-- Cheese drips -->
+  <path d="M88 258 Q96 274 104 258" fill="#fbbf24" />
+  <path d="M420 258 Q428 272 436 258" fill="#fbbf24" />
+  <path d="M180 258 Q190 278 200 258" fill="#fbbf24" />
+  <path d="M310 258 Q320 276 330 258" fill="#fbbf24" />
+
+  <!-- ===== TOMATO ===== -->
+  <rect x="96" y="258" width="320" height="22" rx="4" fill="#ef4444" />
+  <!-- Tomato segments -->
+  <line x1="176" y1="258" x2="176" y2="280" stroke="#dc2626" stroke-width="2" opacity="0.6"/>
+  <line x1="256" y1="258" x2="256" y2="280" stroke="#dc2626" stroke-width="2" opacity="0.6"/>
+  <line x1="336" y1="258" x2="336" y2="280" stroke="#dc2626" stroke-width="2" opacity="0.6"/>
+
+  <!-- ===== PATTY ===== -->
+  <rect x="82" y="280" width="348" height="52" rx="12" fill="url(#patty)" />
+  <!-- Grill marks -->
+  <line x1="120" y1="285" x2="160" y2="328" stroke="#3b0f05" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <line x1="175" y1="285" x2="215" y2="328" stroke="#3b0f05" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <line x1="230" y1="285" x2="270" y2="328" stroke="#3b0f05" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <line x1="285" y1="285" x2="325" y2="328" stroke="#3b0f05" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <line x1="340" y1="285" x2="380" y2="328" stroke="#3b0f05" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- ===== BOTTOM BUN ===== -->
+  <ellipse cx="256" cy="336" rx="174" ry="20" fill="#d97706" />
+  <rect x="82" y="336" width="348" height="36" rx="0" fill="url(#bunBot)" />
+  <ellipse cx="256" cy="372" rx="174" ry="24" fill="#d97706" />
+  <ellipse cx="256" cy="368" rx="174" ry="22" fill="#fbbf24" />
+</svg>
