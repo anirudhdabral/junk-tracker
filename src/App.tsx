@@ -25,11 +25,11 @@ function App() {
     <div className="min-h-screen bg-background text-foreground">
       <div className="fixed top-0 left-0 w-full h-1 bg-linear-to-r from-brand-primary via-brand-secondary to-orange-500 z-100" />
       
-      <main className="container mx-auto px-6 max-w-5xl pt-16 md:pt-8">
+      <main className="container mx-auto px-6 max-w-5xl pt-8">
         <motion.header 
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mb-16 md:mb-10 text-center space-y-4"
+          className="mb-8 text-center space-y-4"
         >
             <h1 className="text-3xl md:text-5xl font-black tracking-tighter leading-none">
                Junk<span className="text-brand-primary">Tracker</span>
@@ -39,7 +39,7 @@ function App() {
             </p>
         </motion.header>
 
-        <section className="mb-20">
+        <section className="mb-10">
            <Dashboard entries={entries} />
         </section>
         
